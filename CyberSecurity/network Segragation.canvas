@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"83a3fd2b485dc4bd","type":"group","x":540,"y":-470,"width":880,"height":670,"label":"The Companys networks"},
+		{"id":"c42fbfec2ced9d12","type":"group","x":140,"y":-280,"width":340,"height":420,"label":"Pre Checks"},
+		{"id":"1ad0d4c0d96770f8","type":"text","text":"# DMZ\nuses an isolated protocol that doesnt alow untrusted network connections to the outside world ","x":180,"y":-251,"width":250,"height":183},
+		{"id":"a2ad847ab4cc4431","type":"text","text":"# Honeypot","x":215,"y":0,"width":180,"height":60},
+		{"id":"118fafd65baf15ad","type":"text","text":"# INTERNET\n\n","x":-116,"y":-283,"width":176,"height":63},
+		{"id":"a242f6e77141c3f0","type":"text","text":"### Staff VPN","x":685,"y":-440,"width":250,"height":60},
+		{"id":"bdc000ff7efa1254","type":"text","text":"Intranet => satelite","x":713,"y":-335,"width":195,"height":60},
+		{"id":"bdd76cc260465c1c","type":"text","text":"# CORE NETWORK DATA AND COMPLIENCE ZONE\n","x":935,"y":-410,"width":250,"height":210},
+		{"id":"41b139c1b59b3fdb","type":"text","text":"PROXY","x":329,"y":-251,"width":101,"height":60},
+		{"id":"23a131af65ec94b9","type":"text","text":"# SIEM \n## security management servers","x":1100,"y":-55,"width":250,"height":153},
+		{"id":"e31185399aa2c053","type":"text","text":"### extranet \n### business VPN","x":713,"y":-52,"width":250,"height":82}
+	],
+	"edges":[
+		{"id":"04194c6b86946cd4","fromNode":"118fafd65baf15ad","fromSide":"right","toNode":"1ad0d4c0d96770f8","toSide":"left"},
+		{"id":"649c2636816a3f5c","fromNode":"1ad0d4c0d96770f8","fromSide":"bottom","toNode":"a2ad847ab4cc4431","toSide":"top"},
+		{"id":"98764136338795b4","fromNode":"a2ad847ab4cc4431","fromSide":"top","toNode":"1ad0d4c0d96770f8","toSide":"bottom"},
+		{"id":"fa8b5bbd4f51163e","fromNode":"1ad0d4c0d96770f8","fromSide":"top","toNode":"a242f6e77141c3f0","toSide":"left"},
+		{"id":"2747d4904f8bcb47","fromNode":"1ad0d4c0d96770f8","fromSide":"top","toNode":"bdc000ff7efa1254","toSide":"left","fromEnd":"arrow"},
+		{"id":"1cfe8edb89f6fa0a","fromNode":"a242f6e77141c3f0","fromSide":"bottom","toNode":"bdc000ff7efa1254","toSide":"top"},
+		{"id":"ee5e0ceca8da5b9e","fromNode":"a2ad847ab4cc4431","fromSide":"right","toNode":"23a131af65ec94b9","toSide":"left"},
+		{"id":"5a5f4a1e8001ca81","fromNode":"e31185399aa2c053","fromSide":"right","toNode":"23a131af65ec94b9","toSide":"left"},
+		{"id":"bfa5e675861c84de","fromNode":"a2ad847ab4cc4431","fromSide":"right","toNode":"e31185399aa2c053","toSide":"left","fromEnd":"arrow"},
+		{"id":"f72d6ad2a79f4b72","fromNode":"bdd76cc260465c1c","fromSide":"left","toNode":"bdc000ff7efa1254","toSide":"right"},
+		{"id":"1e91b2da2d73d38a","fromNode":"e31185399aa2c053","fromSide":"top","toNode":"bdd76cc260465c1c","toSide":"bottom"}
+	]
+}

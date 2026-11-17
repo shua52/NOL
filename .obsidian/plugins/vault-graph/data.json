@@ -1,0 +1,33 @@
+{
+  "ghosts": false,
+  "templates": false,
+  "flatMonths": false,
+  "words": true,
+  "folderColors": {
+    "(vault root)": "g6",
+    "braindump": "g7",
+    "CyberSecurity": "g10"
+  },
+  "subfolderColors": {},
+  "tagColors": {},
+  "subtagColors": {},
+  "tagShown": {},
+  "folderShown": {},
+  "pinned": [
+    "\u0000vault-graph:pins:2"
+  ],
+  "panEnabled": true,
+  "compactAxis": true,
+  "unlinkedByFolder": true,
+  "unlinkedTintByFolder": false,
+  "countBars": true,
+  "rootInOrder": false,
+  "devTools": false,
+  "fitCap": true,
+  "dim": "folder",
+  "liveRefresh": true,
+  "lastSeenVersion": "2.9.0",
+  "lastSeen": 1794877599808,
+  "bandOpen": true,
+  "sheetOpen": true
+}
