@@ -7,6 +7,7 @@ this is a all inlusive dump of notes, info, Memes from the extended [C](https://
 
 2026-11-15 -> start 
 2026-11-16 -> comilers gcc and code::blocks
+2026-11-17 -> variable assingment 
 
 ## dir 
 ```table-of-contents
@@ -24,3 +25,9 @@ my current goal is to WITHOUT AI AT ALL create 2 basic In/Out systems programing
 	1) a custom CLI interface that can understand basic bash functionality including 
 	2) cd / ls / pwd / etc...etc
 2) create a costom text editer. doesnt need to be neovim js needs to work...
+![[C???.jpg]]
+# C++ RAN
+## variables loops etc...
+
+### initilazation vs assignment
+initialization gives a variable an initial value at the point when it is created. Assignment gives a variable a value at some point after the variable is created.

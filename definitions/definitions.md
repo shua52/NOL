@@ -300,3 +300,17 @@ Open Web App Security Projecy sick name IMO
 # systems programing
 
 the idea of programing on a low level and talkin directly or closely to what your machine does... eg: assembly, memory buffers/editing, Bios/cpu Privlage escalation & kernel level shenanigains
+
+---
+
+# IoT
+
+Internet of Things
+
+---
+
+# Authenticated vuln
+
+*Authenticated exploit*
+
+an exploit that requires some form of valid credentials

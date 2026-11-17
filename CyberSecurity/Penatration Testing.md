@@ -1,4 +1,4 @@
-#offensive #cybersecurity #web #
+#offensive #cybersecurity #web 
 penatration testing is any activities that involve being hired to get somwhere your not suposed to be digitally of IRL.
 # Log descriptions
 
@@ -83,7 +83,7 @@ very intuative.
 
 ## Initial access 
 
-# enumeration Basics: Host Discovery and Port scanning
+# Enumeration Basics: Host Discovery and Port scanning
 2026-11-09
 
 [[NMAP]] will have much more in depth understanding of the main port scanner recon tool see also [[AUTO CHEAT SHEET]] for a list of common ports and there services
@@ -156,6 +156,32 @@ like DNS modules or port scanner... etc etc
 
 ---
 
+# Endpoint Exploitation And Vulnerablity Databases 
+
+## Whats an Endpoint. 
+
+anything a user can atted to 
+
+- laptops and desktops
+- Smartphones and tablets
+- Servers
+- IoT devices (e.g., smart cameras, sensors)
+- Virtual machines and containers
+nothing useable w/a screen is safe 
+[moriah blackHat](https://youtu.be/5HpphRnlzxk?si=bDGwunVisDHMivtR) she has a cool thing on how IoT's can be explioted using online adds from semi trusted add brokers....
+
+
+>[!IMPORTANT]
+>the only honest marketing Campaine is a dead one
+
+
+## exploit DB
+searching for a service by version and by name on exploitDB which is a exploit site managed by OffSec themselves. 
+
+if an exploit is an Authenticated vuln it means as follows <- 
+
+
+
 # Tools links ETC...
 
 ## tools
@@ -203,6 +229,7 @@ https://dorksearch.com/
 
 [nmap](https://nmap.org/book/) 
 - do i need to say more...
+
 
 
 

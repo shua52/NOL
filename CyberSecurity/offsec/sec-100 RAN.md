@@ -62,6 +62,8 @@ cmdlets output somethings akin towards Objects as wed find in [[python]] or anot
 
 they are known as [.NET or COM](https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-.net-and-com-objects--new-object-?view=powershell-7.4) 
 
+see [[C family]] and **C#**
+
 ```powershell
 get-help cmd
 ```
