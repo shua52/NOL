@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CyberSecurity/coding/C && C++.md",
+                "file": "CyberSecurity/coding/C family.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "C && C++"
+              "title": "C family"
             }
           },
           {
@@ -102,7 +102,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -304,14 +304,14 @@
       "local-dictation:Speech Kit — start dictation": false
     }
   },
-  "active": "d63412091f4c506b",
+  "active": "19ee2db5dd0f1472",
   "lastOpenFiles": [
-    "CyberSecurity/offsec/sec-100 RAN.md",
+    "Java Script RAN.md",
     "HOME.md",
+    "CyberSecurity/offsec/sec-100 RAN.md",
     "CyberSecurity/KRYPTOS/cryptography RAN.md",
     "CyberSecurity/Penatration Testing.md",
-    "Java Script RAN.md",
-    "CyberSecurity/coding/C && C++.md",
+    "CyberSecurity/coding/C family.md",
     "CyberSecurity/coding/Screenshot_20261115_224242.png",
     "CyberSecurity/coding",
     "CyberSecurity/wireshark_basics_reference_guide *AI*.md",
