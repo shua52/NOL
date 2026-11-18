@@ -31,3 +31,13 @@ my current goal is to WITHOUT AI AT ALL create 2 basic In/Out systems programing
 
 ### initilazation vs assignment
 initialization gives a variable an initial value at the point when it is created. Assignment gives a variable a value at some point after the variable is created.
+
+## operators and syntax 
+
+``#include``
+is the lib importer
+
+>[!TIP]
+>It might be helpful to imagine the `<<` operator (and `>>` operator) as a conveyor belt that moves data in the direction indicated. In this case, when the content is conveyed to `std::cout`, it gets output.
+
+to end a line use the ::endl operator or else the results will be concatanated throughout the program 

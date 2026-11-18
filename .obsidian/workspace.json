@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -280,8 +280,9 @@
       "local-dictation:Speech Kit — start dictation": false
     }
   },
-  "active": "3634936e2b3e4c97",
+  "active": "19ee2db5dd0f1472",
   "lastOpenFiles": [
+    "CyberSecurity/Penatration Testing.md",
     "CyberSecurity/coding/C family.md",
     "Pasted image 20261016123151.png",
     "Pasted image 20261016123442.png",
@@ -293,7 +294,6 @@
     "CyberSecurity/Java Script RAN.md",
     "HOME.md",
     "CyberSecurity/KRYPTOS/cryptography RAN.md",
-    "CyberSecurity/Penatration Testing.md",
     "CyberSecurity/coding/Screenshot_20261115_224242.png",
     "CyberSecurity/coding",
     "CyberSecurity/wireshark_basics_reference_guide *AI*.md",
