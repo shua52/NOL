@@ -320,3 +320,15 @@ an exploit that requires some form of valid credentials
 # smtp
 
 Simple Mail Transfer Protocol
+
+---
+
+# Reverse Shell
+
+a malicious program that allows the attacker to connect to the target machine and run commands iligimatatly
+
+---
+
+# microslop
+
+microsoft but po st "k2" google chrome still takes 80% of ram

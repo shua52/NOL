@@ -1,4 +1,12 @@
-#offensive #cybersecurity #web 
+---
+tags:
+  - offensive
+  - cybersecurity
+  - ran
+  - web
+  - dir
+---
+
 penatration testing is any activities that involve being hired to get somwhere your not suposed to be digitally of IRL.
 # Log descriptions
 
@@ -189,10 +197,22 @@ our example uses this
 python Pyscript_name 192.168.xx.xxx email@evilcorpone.com
 ```
 
+## [[NetCat]] & Reverse shell
+
+we used a gibbon host vuln setup for us on exploit.db as shown above to get a target machine to trigger a Reverse Shell which was made clear by the NetCat program. netcat deserves its own file entirely since it is integral to the Tcp/Ip stack and talking to machines.
+
+## Expliot frameworks
+
+a place were exploits are descovered developed and made aware of
+
+
 
 # Tools links ETC...
 
 ## tools
+[[metasploit]]
+- most common youtuber trap for exploit sharing 
+- ai recomended by slop channels
 
 [[wireshark]]
 - for packet transfer analysis 
