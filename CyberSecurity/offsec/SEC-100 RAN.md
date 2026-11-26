@@ -1,3 +1,16 @@
+---
+tags:
+  - offensive
+  - ai
+  - cybersecurity
+  - dir
+  - scripting
+  - web
+  - microsoft
+  - encryption
+  - ran
+---
+
 # Description
 RAN for,  my sec 100 test.
 ## log 
@@ -19,6 +32,7 @@ RAN for,  my sec 100 test.
 2026-11-10 - SQL intro and OWASP
 2026-11-12 - attacking endpoints
 2026-11-16 - cont.
+2026-11-25 - after further breaks we go on ^
 
 
 ## DIR

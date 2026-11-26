@@ -181,6 +181,14 @@ searching for a service by version and by name on exploitDB which is a exploit s
 if an exploit is an Authenticated vuln it means as follows <- 
 
 
+## using python scripts 
+
+sometimes (never this simple) you can use a python script on a specified version u found on exploit.db
+our example uses this 
+```bash
+python Pyscript_name 192.168.xx.xxx email@evilcorpone.com
+```
+
 
 # Tools links ETC...
 

@@ -14,7 +14,8 @@
   "tagShown": {},
   "folderShown": {},
   "pinned": [
-    "\u0000vault-graph:pins:2"
+    "\u0000vault-graph:pins:2",
+    "CyberSecurity/KRYPTOS/cryptography RAN.md"
   ],
   "panEnabled": true,
   "compactAxis": true,
@@ -27,7 +28,7 @@
   "dim": "folder",
   "liveRefresh": true,
   "lastSeenVersion": "2.9.0",
-  "lastSeen": 1794924310869,
+  "lastSeen": 1795658555589,
   "bandOpen": true,
   "sheetOpen": true
 }

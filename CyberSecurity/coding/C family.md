@@ -40,4 +40,27 @@ is the lib importer
 >[!TIP]
 >It might be helpful to imagine the `<<` operator (and `>>` operator) as a conveyor belt that moves data in the direction indicated. In this case, when the content is conveyed to `std::cout`, it gets output.
 
-to end a line use the ::endl operator or else the results will be concatanated throughout the program 
+to end a line use the ::endl operator or else the results will be concatanated throughout the program.
+
+### Receving user input editing data
+
+>[!IMPORTANT]
+>this will NOT cover memory editing thats more advanced for the scope of these basics
+
+the simplest way to recive data and write it to a variable is
+
+```c++ 
+#include <iostream>
+
+int main() {
+	std::cout << "whats your favorite number";
+	
+	int x{};
+	std::cin >> x;
+	
+	std::cout << "crazy guess" << x << n\ std::endl;
+	std::cout << "how'd i do?";
+	
+	return 0;
+}
+```

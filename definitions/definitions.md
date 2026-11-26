@@ -314,3 +314,9 @@ Internet of Things
 *Authenticated exploit*
 
 an exploit that requires some form of valid credentials
+
+---
+
+# smtp
+
+Simple Mail Transfer Protocol
