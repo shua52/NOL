@@ -5,13 +5,13 @@
 
 Understanding the difference between these two filter types is crucial for efficient packet analysis.
 
-| Feature | Capture Filters | Display Filters |
-| :--- | :--- | :--- |
-| **When it applies** | **Before** packets are captured (at the interface level). | **After** packets are already captured (or loaded from a `.pcap`). |
-| **Data retention** | Dropped packets are **permanently lost** and not saved to memory/disk. | All captured packets remain intact; non-matching packets are just hidden. |
-| **Syntax Engine** | **BPF** (Berkeley Packet Filter) — same as `tcpdump`. | **Wireshark native syntax** (much richer and protocol-aware). |
-| **Performance** | High performance; reduces file size and prevents buffer drops on busy links. | Can be CPU-intensive on massive capture files. |
-| **When to use** | High-traffic networks, long-term captures, or when you *only* care about a specific host/port and want to save disk space. | Troubleshooting, deep packet inspection, and exploratory analysis where you don't want to risk missing related background traffic (e.g., DNS, ARP). |
+| Feature             | Capture Filters                                                                                                            | Display Filters                                                                                                                                     |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **When it applies** | **Before** packets are captured (at the interface level).                                                                  | **After** packets are already captured (or loaded from a `.pcap`).                                                                                  |
+| **Data retention**  | Dropped packets are **permanently lost** and not saved to memory/disk.                                                     | All captured packets remain intact; non-matching packets are just hidden.                                                                           |
+| **Syntax Engine**   | **BPF** (Berkeley Packet Filter) — same as `tcpdump`.                                                                      | **Wireshark native syntax** (much richer and protocol-aware).                                                                                       |
+| **Performance**     | High performance; reduces file size and prevents buffer drops on busy links.                                               | Can be CPU-intensive on massive capture files.                                                                                                      |
+| **When to use**     | High-traffic networks, long-term captures, or when you *only* care about a specific host/port and want to save disk space. | Troubleshooting, deep packet inspection, and exploratory analysis where you don't want to risk missing related background traffic (e.g., DNS, ARP). |
 
 ---
 

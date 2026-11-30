@@ -14,8 +14,7 @@
   "tagShown": {},
   "folderShown": {},
   "pinned": [
-    "\u0000vault-graph:pins:2",
-    "CyberSecurity/offsec/SEC-100 RAN.md"
+    "\u0000vault-graph:pins:2"
   ],
   "panEnabled": true,
   "compactAxis": true,
@@ -28,7 +27,7 @@
   "dim": "folder",
   "liveRefresh": true,
   "lastSeenVersion": "2.9.0",
-  "lastSeen": 1795810456007,
+  "lastSeen": 1796055795407,
   "bandOpen": true,
   "sheetOpen": true
 }
