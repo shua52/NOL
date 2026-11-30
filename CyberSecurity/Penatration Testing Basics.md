@@ -164,7 +164,12 @@ like DNS modules or port scanner... etc etc
 
 ---
 
-# Endpoint Exploitation And Vulnerablity Databases 
+
+#
+
+# Initial expliot Via Endpoints
+
+great place to start a pentest if you have credentials is an endpoint 
 
 ## Whats an Endpoint. 
 
@@ -204,6 +209,36 @@ we used a gibbon host vuln setup for us on exploit.db as shown above to get a ta
 ## Expliot frameworks
 
 a place were exploits are descovered developed and made aware of
+
+# Detection Avoidance 
+
+## 'LIVING OFF THE LAND'
+
+LOTL 
+as defined by [kaspersky](https://encyclopedia.kaspersky.com/glossary/lotl-living-off-the-land/) defines such attacks as when an attacker uses the resources in house to legitimate its proceses. it deals with detection by becoming a trusted service.
+
+>[!Note]
+>Attackers do not leave traces in the form of malicious files on device hard drives, so Living off the Land attacks cannot be detected by comparing [signatures](https://encyclopedia.kaspersky.com/glossary/attack-signature/)
+
+to detect such attacks be aware of Behavioral Analysis. 
+
+### LOTL & microsoft privlage escalation
+
+using SQLCMD on port 1433 or other ports that are avalible that run [sqlcmd](https://learn.microsoft.com/en-us/sql/tools/sqlcmd/sqlcmd-use-utility?view=sql-server-ver17) is a simple way to escalate privlages on a windows machine you have access to.
+
+```sql 
+
+EXEC sp_configure 'show advacned options', 1;
+
+```
+
+
+![[Screenshot_20261130_123546.png]]
+
+this is fig one get thigs set and find your target port using windows shindig
+![[escalationsql.png]]
+
+now you can run whoami init lad
 
 
 

@@ -332,3 +332,9 @@ a malicious program that allows the attacker to connect to the target machine an
 # microslop
 
 microsoft but po st "k2" google chrome still takes 80% of ram
+
+---
+
+# LOTL
+
+Living Off The Land attacks defined by kaspersky. as a method of attack used to avoid detection

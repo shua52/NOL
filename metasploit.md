@@ -19,5 +19,22 @@ we js did a stepby step sql microslop hack
 
 ## firefox walkthrough
 
+when using metasploit looking for this section in options tells us the most usefull info 
 
+
+![[Screenshot_20261130_113257.png]]
+
+so using this we can tell alot of usefull jargon and some things well have to filter out
+
+### exploiot created a web server
+
+so metasploit used some wizadry to create for us a private link that links to our own private web server. 
+
+now we can use 
+
+```bash 
+set URIPATH freeCandyInhere:)
+```
+
+as the URI or visual hyperlinked text
 

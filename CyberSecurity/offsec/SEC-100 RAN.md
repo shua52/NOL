@@ -31,8 +31,7 @@ RAN for,  my sec 100 test.
 2026-11-09 - cont + nmap Basics Rehash - Web Attacks start
 2026-11-10 - SQL intro and OWASP
 2026-11-12 - attacking endpoints
-2026-11-16 - cont.
-2026-11-25 - after further breaks we go on ^
+
 
 
 ## DIR
@@ -411,7 +410,7 @@ aka break in within the scope...
 - doesnt always show false posotives
 - show but dont use
 
-## [[Penatration Testing]].
+## [[Penatration Testing Basics]].
 - do the bad things 
 - see if company is exploitable by doing
 - the people arent off the table
