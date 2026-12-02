@@ -346,3 +346,23 @@ Living Off The Land attacks defined by kaspersky. as a method of attack used to 
 *System Admistrator, Microsoft SQL admin, sysadmin, sa*
 
 the Systems Adminstrator is a user that controls the machines configuration throught many users on a microsoft sql server
+
+---
+
+# Fitness
+
+a way to identify via a score/quantity how closely a block of text matches a frequency table.
+
+---
+
+# Tetragrams
+
+multi letter frequency tables
+
+---
+
+# Vigenere cypher
+
+*vigenere*
+
+a cypher that uses a key to scramble how the alphabet is used and uses multiple letters as aopssed to a ROT which is a Integer shift.

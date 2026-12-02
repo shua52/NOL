@@ -52,10 +52,60 @@ To encrypt, each letter of the plaintext is shifted by the number of positions i
 
 offsec 
 [[Five-ways-to-crack-a-Vigenere-cipher.pdf]] 
+this code is all from the above doc.
+
+```python 
+ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+def encrypt(plaintext,key):
+ciphertext = ''
+for i in range(len(plaintext)):
+p = ALPHABET.index(plaintext[i])
+k = ALPHABET.index(key[i%len(key)])
+c = (p + k) % 26
+ciphertext += ALPHABET[c]
+return ciphertext
+
+def decrypt(ciphertext,key):
+plaintext = ''
+for i in range(len(ciphertext)):
+p = ALPHABET.index(ciphertext[i])
+k = ALPHABET.index(key[i%len(key)])
+c = (p - k) % 26
+plaintext += ALPHABET[c]
+return plaintext
+```
+
+what about edge case where key is longer than
+
+### Tetragrams and why we need them.
+
+a tetragram is like a monogram frequency analysis but instead of assuming the alphabet doesnt repeat like a ROT cypher, letters can repeat and stuff. so you can have multi letter collisions therfore making this needed
+
+```python 
+import math 
+
+tetrafrequencies = [0]*26^4
+for i in range(len(text) - 3):
+x = (ALPHABET.index(text[i])*26*26*26 +
+ALPHABET.index(text[i+1])*26*26 +
+ALPHABET.index(text[i+2])*26 +
+ALPHABET.index(text[i+3]))
+tetrafrequencies[x] += 1
+for i in range(26^4):
+tetrafrequencies[i] = tetrafrequencies[i] / (len(text)-3)
+
+
+```
+
+![[Pasted image 20261202144959.png]]
+### takeaways from how to make a vigenere unreadable 
+
+make the cyphertext close to but still magnitudes longer than the cyphertext
+
+use a translator this will rend the output less readable unless known exactly which tanslation program was used. 
+	make sure the language you translate to has the most discrepensies 
 
 ## XOR binary Cypher 
-
-we start later...
 
 2026-11-01
 
@@ -75,6 +125,7 @@ AES is the base for shuffeling your text into a non symetric mess meaning its no
 >[!caution]
 >AES 64 isnt secure 
 >aes typically starts at 128 for insane but goes to 512 for why the heck amount of secure 
+
 
 # Asymetric encrptyion keys
 
@@ -96,3 +147,25 @@ you can encrypt to gpg or gnu's mail based HTTP RSA encrytption thingee
 
 this is the No 4 on the [[Web Structures & Attacks#OWASP]] list
 
+# Fitness
+
+2026-12-02
+
+so when we reffer to Fitness in Cryptographic places (or computer science) we mean to say that its a quantity of how well we fit our desired critieria calculating fitness requires a set of logrithims laid out to determine how close you get to the desired tetragrams (or mono)
+
+
+## $cos(y_i x_i)$  using vectors to verify Fitness 
+
+aparently facinatingly if you just line the values up into a vector 
+
+```python 
+from math import sqrt 
+def cosangle(x,y): 
+	numerator = 0 lengthx2 = 0 lengthy2 = 0 
+	for i in range(len(x)): 
+		numerator += x[i]*y[i] 
+		lengthx2 += x[i]*x[i] 
+		lengthy2 += y[i]*y[i] 
+	return numerator / sqrt(lengthx2*lengthy2)
+```
+i havent verified it works but if you alegedly get a value of -9 or lower its likely corect and then you can run a modified ceaser shift loop.
