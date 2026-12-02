@@ -9,6 +9,8 @@ tags:
   - microsoft
   - encryption
   - ran
+  - build
+  - defense
 ---
 
 # Description
@@ -31,6 +33,7 @@ RAN for,  my sec 100 test.
 2026-11-09 - cont + nmap Basics Rehash - Web Attacks start
 2026-11-10 - SQL intro and OWASP
 2026-11-12 - attacking endpoints
+2026-11-30 - microsoft & linux basic privelage escalation
 
 
 
@@ -412,7 +415,7 @@ aka break in within the scope...
 
 ## [[Penatration Testing Basics]].
 - do the bad things 
-- see if company is exploitable by doing
+- see if companysor is exploitable by doing
 - the people arent off the table
 
 ## [[Web Structures & Attacks]]
@@ -420,9 +423,23 @@ aka break in within the scope...
 - what are they 
 - who 
 - how
-- atack surface 
-- atack vector 
+- attack surface 
+- attack vector 
 - agentic integration
 - buzzwords buzzwords buzzwords
 
-[[wireshark_basics_reference_guideAI]]
+[[wireshark_basics_reference_guide AI]] 
+
+## Privlage escalation
+
+is a large task in a penatration test and is the holy grail of things to do.
+
+
+doing stuff you dont have permission to do. 
+
+we did this in [[Penatration Testing Basics#LOTL & microsoft privlage escalation]]
+with a simple subset of SQL injection into a terminal and found that the sa user had a blank password. so basically an edge case where we made ourselves run commands as a user we normally would not have access to run commands as... again this was dummy simple worth a shot in the wild.
+
+![[Screenshot_20261130_190441.png]]
+
+its always the cute things u gotta be scared of this is linpeas a automated privlage escalation tester.

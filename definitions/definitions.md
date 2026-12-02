@@ -338,3 +338,11 @@ microsoft but po st "k2" google chrome still takes 80% of ram
 # LOTL
 
 Living Off The Land attacks defined by kaspersky. as a method of attack used to avoid detection
+
+---
+
+# sa user
+
+*System Admistrator, Microsoft SQL admin, sysadmin, sa*
+
+the Systems Adminstrator is a user that controls the machines configuration throught many users on a microsoft sql server

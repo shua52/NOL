@@ -1,8 +1,3 @@
----
-
-kanban-plugin: board
-
----
 
 ## Admin tasks
 

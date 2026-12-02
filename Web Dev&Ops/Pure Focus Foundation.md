@@ -3,7 +3,6 @@ tags:
   - web
   - project
   - "#brainstorming"
-kanban-plugin: board
 ---
 [the folder](/home/asciitaurus/Documents/pure_focus_foundation/) 
 
