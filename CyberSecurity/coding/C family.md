@@ -50,6 +50,9 @@ is the lib importer
 
 to end a line use the ::endl operator or else the results will be concatanated throughout the program.
 
+![[Screenshot_20261207_135519.png]]
+
+
 ### Receving user input editing data
 
 >[!IMPORTANT]
@@ -70,6 +73,20 @@ int main() {
 	std::cout << "how'd i do?";
 	
 	return 0;
+}
+```
+
+### whitespace and formating 
+```cpp 
+int main()
+{
+    std::cout << "This is a really, really, really, really, really, really, really, "
+        "really long line\n"; // one extra indentation for continuation line
+
+    std::cout << "This is another really, really, really, really, really, really, really, "
+                 "really long line\n"; // text aligned with the previous line for continuation line
+
+    std::cout << "This one is short\n";
 }
 ```
 
@@ -97,5 +114,6 @@ this is interesting it just assigns x to a random slot of now defunct memory. so
 modern compliers are not silly they useally warn you in advance 
 
 ```c:\VCprojects\test\test.cpp(11) : warning C4700: uninitialized local variable 'x' used``
+
 
 
