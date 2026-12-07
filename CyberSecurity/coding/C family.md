@@ -26,6 +26,14 @@ my current goal is to WITHOUT AI AT ALL create 2 basic In/Out systems programing
 	2) cd / ls / pwd / etc...etc
 2) create a costom text editer. doesnt need to be neovim js needs to work...
 ![[C???.jpg]]
+
+## usefull syntax bits 
+
+```cpp
+std::cout << sizeof(int) << '\n'; // print how many bytes of memory an int value takes
+```
+
+this is usefull if you make something and dont wanna read the archaic tome known as btop 
 # C++ RAN
 ## variables loops etc...
 
@@ -85,4 +93,9 @@ int main()
 ```
 
 this is interesting it just assigns x to a random slot of now defunct memory. sometimes you can run this program back to back and get wildly different numbers depending on what your machines runnign at the moment. 
+
+modern compliers are not silly they useally warn you in advance 
+
+```c:\VCprojects\test\test.cpp(11) : warning C4700: uninitialized local variable 'x' used``
+
 
