@@ -64,3 +64,25 @@ int main() {
 	return 0;
 }
 ```
+
+## Unintiliased variables & memory storage intro
+
+variable that has not been given a known value (through initialization or assignment) is called an **Uninitialized variable**.  
+
+```cpp
+#include <iostream>
+
+int main()
+{
+    // define an integer variable named x
+    int x; // this variable is uninitialized because we haven't given it a value
+
+    // print the value of x to the screen
+    std::cout << x << '\n'; // who knows what we'll get, because x is uninitialized
+
+    return 0;
+}
+```
+
+this is interesting it just assigns x to a random slot of now defunct memory. sometimes you can run this program back to back and get wildly different numbers depending on what your machines runnign at the moment. 
+

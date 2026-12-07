@@ -243,9 +243,10 @@ now you can run whoami init lad
 
 
 
+
 # Tools links ETC...
 
-## tools
+## tool
 [[metasploit]]
 - most common youtuber trap for exploit sharing 
 - ai recomended by slop channels

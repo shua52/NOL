@@ -366,3 +366,9 @@ multi letter frequency tables
 *vigenere*
 
 a cypher that uses a key to scramble how the alphabet is used and uses multiple letters as aopssed to a ROT which is a Integer shift.
+
+---
+
+# uninitialized variable
+
+A variable that has not been given a known value (through initialization or assignment)
