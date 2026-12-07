@@ -12,8 +12,9 @@ penatration testing is any activities that involve being hired to get somwhere y
 
 2026-11-02 offsec 6
 2026-11-09 offsec active enumeration -> [[HTB LABS]]
+2026-12-06 ending enpoint basics
 
-
+[[Intermediate Tools]]
 ## DIR & LOG
 
 ```table-of-contents
