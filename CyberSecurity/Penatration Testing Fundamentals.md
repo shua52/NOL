@@ -241,6 +241,16 @@ this is fig one get thigs set and find your target port using windows shindig
 
 now you can run whoami init lad
 
+# Defense Evasion
+
+we already understand TCP ports and how they work for a firewall ruleset 
+
+something else of note is a technology called [IDS](https://www.paloaltonetworks.com/cyberpedia/what-is-an-intrusion-detection-system-ids) or an IDS is used before the firewall and runs on the network switch device monitoring and notfying admins and defense protocol programs 
+
+an IDS just see's you via behavior either anomaly detection or signiture based for known attack patterns. 
+
+
+ 
 
 
 

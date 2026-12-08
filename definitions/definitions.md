@@ -372,3 +372,17 @@ a cypher that uses a key to scramble how the alphabet is used and uses multiple 
 # uninitialized variable
 
 A variable that has not been given a known value (through initialization or assignment)
+
+---
+
+# TCP
+
+Transmission Control Protocol
+
+---
+
+# IDS
+
+*Intrusion detection*
+
+intrusion Detection System
