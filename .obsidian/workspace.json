@@ -65,17 +65,28 @@
             "id": "e90628dd45fd7396",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.base",
-                "viewName": "View"
+                "file": "CyberSecurity/coding/C family.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "C family"
+            }
+          },
+          {
+            "id": "12d6ecaeee4699f6",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -147,7 +158,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "37c1d5af174069c0",
@@ -268,9 +279,11 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "e90628dd45fd7396",
+  "active": "12d6ecaeee4699f6",
   "lastOpenFiles": [
+    "Web Dev&Ops/Untitled.md",
     "CyberSecurity/coding/C family.md",
+    "Untitled.base",
     "photos",
     "photos/Screenshot_20261207_135519.png",
     "HOME.md",
@@ -292,7 +305,6 @@
     "CyberSecurity/metasploit.md",
     "CyberSecurity/wireshark_basics_reference_guideAI.md",
     "MySQL.md",
-    "Untitled.base",
     "braindump/braIndex.md",
     "CyberSecurity/offsec/SEC-100 RAN.md",
     "photos/Screenshot_20261130_190441.png",

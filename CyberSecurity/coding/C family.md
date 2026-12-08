@@ -77,6 +77,9 @@ int main() {
 ```
 
 ### whitespace and formating 
+
+spacing can be interesting
+
 ```cpp 
 int main()
 {
@@ -89,6 +92,14 @@ int main()
     std::cout << "This one is short\n";
 }
 ```
+
+The insertion (`<<`) and extraction (`>>`) operators are binary operators, taking `std::cout` or `std::cin` on the left side, and the value to output or variable to input to on the right side. 
+
+### statements // expressions
+
+statments are actions expresions are calculations 
+a statement can have an expression in it or it can be without expression. 
+3rd ish option is its an expression statment 
 
 ## Unintiliased variables & memory storage intro
 
@@ -114,6 +125,7 @@ this is interesting it just assigns x to a random slot of now defunct memory. so
 modern compliers are not silly they useally warn you in advance 
 
 ```c:\VCprojects\test\test.cpp(11) : warning C4700: uninitialized local variable 'x' used``
+
 
 
 
