@@ -250,7 +250,8 @@ something else of note is a technology called [IDS](https://www.paloaltonetworks
 an IDS just see's you via behavior either anomaly detection or signiture based for known attack patterns. 
 
 
- 
+# Password cracking
+
 
 
 

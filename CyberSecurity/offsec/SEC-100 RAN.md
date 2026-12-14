@@ -34,6 +34,7 @@ RAN for,  my sec 100 test.
 2026-11-10 - SQL intro and OWASP
 2026-11-12 - attacking endpoints
 2026-11-30 - microsoft & linux basic privelage escalation
+2026-12-09 - defense Intro 
 
 
 
@@ -443,3 +444,16 @@ with a simple subset of SQL injection into a terminal and found that the sa user
 ![[Screenshot_20261130_190441.png]]
 
 its always the cute things u gotta be scared of this is linpeas a automated privlage escalation tester.
+
+
+# Defensive Basics
+
+every Pentester should be able to pass a SOC one at least. to think like an attacker you must be at least in a basic understandment of the defensive fundimentals. to break you must think like a builder. swinging a hammer will only get you so far 
+
+## SOC management
+
+
+
+
+
+

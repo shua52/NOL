@@ -386,3 +386,9 @@ Transmission Control Protocol
 *Intrusion detection*
 
 intrusion Detection System
+
+---
+
+# SOC
+
+Security Operation Control
