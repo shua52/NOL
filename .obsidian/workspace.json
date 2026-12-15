@@ -86,7 +86,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -280,8 +280,9 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "2009ac4768731354",
+  "active": "e6f4e2dd6b13386b",
   "lastOpenFiles": [
+    "CyberSecurity/coding/C family.md",
     "CyberSecurity/offsec/SEC-100 RAN.md",
     "CyberSecurity/Penatration Testing Fundamentals.md",
     "Big3common.png",
@@ -290,7 +291,6 @@
     "Cloud Penatration.md",
     "CyberSecurity/metasploit.md",
     "Web Dev&Ops/PURE FOCUS TASKS.md",
-    "CyberSecurity/coding/C family.md",
     "HOME.md",
     "CyberSecurity/Intermediate Tools.md",
     "Web Dev&Ops/Untitled.md",
