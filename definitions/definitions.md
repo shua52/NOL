@@ -300,3 +300,113 @@ Open Web App Security Projecy sick name IMO
 # systems programing
 
 the idea of programing on a low level and talkin directly or closely to what your machine does... eg: assembly, memory buffers/editing, Bios/cpu Privlage escalation & kernel level shenanigains
+
+---
+
+# IoT
+
+Internet of Things
+
+---
+
+# Authenticated vuln
+
+*Authenticated exploit*
+
+an exploit that requires some form of valid credentials
+
+---
+
+# smtp
+
+Simple Mail Transfer Protocol
+
+---
+
+# Reverse Shell
+
+a malicious program that allows the attacker to connect to the target machine and run commands iligimatatly
+
+---
+
+# microslop
+
+microsoft but po st "k2" google chrome still takes 80% of ram
+
+---
+
+# LOTL
+
+Living Off The Land attacks defined by kaspersky. as a method of attack used to avoid detection
+
+---
+
+# sa user
+
+*System Admistrator, Microsoft SQL admin, sysadmin, sa*
+
+the Systems Adminstrator is a user that controls the machines configuration throught many users on a microsoft sql server
+
+---
+
+# Fitness
+
+a way to identify via a score/quantity how closely a block of text matches a frequency table.
+
+---
+
+# Tetragrams
+
+multi letter frequency tables
+
+---
+
+# Vigenere cypher
+
+*vigenere*
+
+a cypher that uses a key to scramble how the alphabet is used and uses multiple letters as aopssed to a ROT which is a Integer shift.
+
+---
+
+# uninitialized variable
+
+A variable that has not been given a known value (through initialization or assignment)
+
+---
+
+# TCP
+
+Transmission Control Protocol
+
+---
+
+# IDS
+
+*Intrusion detection*
+
+intrusion Detection System
+
+---
+
+# SOC
+
+Security Operation Control
+
+---
+
+# CIS
+
+Center for Internet Security
+
+---
+
+# CPS
+
+cloud service providers
+
+---
+
+# AWS
+
+Amazon Web Sercvice

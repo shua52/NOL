@@ -8,63 +8,61 @@
         "type": "tabs",
         "children": [
           {
-            "id": "31bbfe27cc124e59",
+            "id": "8b6f4cb1d6d96ec7",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "vault-graph-view",
+              "state": {},
+              "pinned": true,
+              "icon": "vault-graph-disc",
+              "title": "Vault graph"
+            }
+          },
+          {
+            "id": "ac7b395ff28dec50",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CyberSecurity/KRYPTOS/cryptography RAN.md",
+                "file": "Cloud Penatration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cryptography RAN"
+              "title": "Cloud Penatration"
             }
           },
           {
-            "id": "9a0b6e4c9d289452",
+            "id": "dba94bb4b7e3ac9d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CyberSecurity/offsec/sec-100 RAN.md",
+                "file": "CyberSecurity/Penatration Testing Fundamentals.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sec-100 RAN"
+              "title": "Penatration Testing Fundamentals"
             }
           },
           {
-            "id": "d63412091f4c506b",
+            "id": "87ccdfbb226026b0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "HOME.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/graph.json",
+                "bFile": ".obsidian/graph.json",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "HOME"
+              "icon": "diff",
+              "title": "Diff: graph.json  (Working Tree)"
             }
           },
           {
-            "id": "3634936e2b3e4c97",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CyberSecurity/Penatration Testing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Penatration Testing"
-            }
-          },
-          {
-            "id": "19ee2db5dd0f1472",
+            "id": "2009ac4768731354",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -76,33 +74,8 @@
               "icon": "lucide-file",
               "title": "C family"
             }
-          },
-          {
-            "id": "d7d21c1420770303",
-            "type": "leaf",
-            "state": {
-              "type": "vault-graph-view",
-              "state": {},
-              "icon": "vault-graph-disc",
-              "title": "Vault graph"
-            }
-          },
-          {
-            "id": "3c2811c9e3bdd62d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java Script RAN.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Java Script RAN"
-            }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -161,16 +134,6 @@
             }
           },
           {
-            "id": "243ffe23d2de8ff0",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
             "id": "9409aee212d273f9",
             "type": "leaf",
             "state": {
@@ -184,7 +147,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 350.72980880737305,
+    "collapsed": true
   },
   "right": {
     "id": "37c1d5af174069c0",
@@ -219,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CyberSecurity/Untitled.md",
+                "file": "CyberSecurity/offsec/SEC-100 RAN.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -262,7 +226,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CyberSecurity/Untitled.md",
+                "file": "CyberSecurity/offsec/SEC-100 RAN.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -286,13 +250,12 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 259.414794921875
   },
   "left-ribbon": {
     "hiddenItems": {
       "graph:Open graph view": false,
       "switcher:Open quick switcher": false,
-      "vault-graph:Vault graph": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
@@ -300,56 +263,60 @@
       "bases:Create new base": false,
       "omnisearch:Omnisearch": false,
       "vault-size-history:Vault size history": false,
+      "vault-graph:Vault graph": false,
       "obsidian-git:Open Git source control": false,
-      "local-dictation:Speech Kit — start dictation": false
+      "local-dictation:Speech Kit — start dictation": false,
+      "obsidian-kanban:Create new board": false
     }
   },
-  "active": "19ee2db5dd0f1472",
+  "active": "8b6f4cb1d6d96ec7",
   "lastOpenFiles": [
-    "Java Script RAN.md",
-    "HOME.md",
-    "CyberSecurity/offsec/sec-100 RAN.md",
-    "CyberSecurity/KRYPTOS/cryptography RAN.md",
-    "CyberSecurity/Penatration Testing.md",
+    "CyberSecurity/Web Structures & Attacks.md",
     "CyberSecurity/coding/C family.md",
-    "CyberSecurity/coding/Screenshot_20261115_224242.png",
-    "CyberSecurity/coding",
-    "CyberSecurity/wireshark_basics_reference_guide *AI*.md",
-    "CyberSecurity/coding/Pure Focus Foundation.md",
-    "HTB LABS.md",
+    "CyberSecurity/offsec/SEC-100 RAN.md",
+    "CyberSecurity/Penatration Testing Fundamentals.md",
+    "Big3common.png",
+    "Screenshot_20261215_121834.png",
+    "Screenshot_20261215_121649.png",
+    "Cloud Penatration.md",
+    "CyberSecurity/metasploit.md",
+    "Web Dev&Ops/PURE FOCUS TASKS.md",
+    "HOME.md",
+    "CyberSecurity/Intermediate Tools.md",
+    "Web Dev&Ops/Untitled.md",
+    "Untitled.base",
+    "photos",
+    "photos/Screenshot_20261207_135519.png",
+    "CyberSecurity/DNS & DCHP.md",
+    "CyberSecurity/scripting/PS Scripts.md",
+    "photos/Screenshot_20261206_193639.png",
+    "CyberSecurity/KRYPTOS/Five-ways-to-crack-a-Vigenere-cipher.pdf",
+    "CyberSecurity/KRYPTOS/cryptography RAN.md",
+    "photos/Pasted image 20261202144959.png",
+    "CyberSecurity/Nmap-Cheat-Sheet.pdf",
+    "CyberSecurity/KRYPTOS/SSL n TLS.md",
+    "CyberSecurity/cyber history.md",
+    "cyber history.md",
+    "Youtube/ATTS directory.md",
+    "Youtube/DDOS. the lamest way to hack someone.md",
+    "photos/escalationsql.png",
+    "CyberSecurity/wireshark_basics_reference_guideAI.md",
+    "MySQL.md",
+    "braindump/braIndex.md",
+    "photos/Screenshot_20261130_190441.png",
+    "CyberSecurity/wireshark_basics_reference_guide AI.md",
+    "CyberSecurity/AUTO CHEAT SHEET.md",
     "CyberSecurity/Sql General.md",
-    "home/asciitaurus/Documents/pure_focus_foundation.md",
+    "CyberSecurity/AI.md",
+    "CyberSecurity/bash.md",
+    "photos/Screenshot_20261130_123546.png",
+    "photos/Screenshot_20261130_113257.png",
+    "Web Dev&Ops",
+    "CyberSecurity/coding",
     "home/asciitaurus/Documents",
     "home/asciitaurus",
     "home",
-    "CyberSecurity/Web Structures & Attacks.md",
-    "Screenshot_20261110_122210.png",
-    "Pasted image 20261110120121.png",
-    "CyberSecurity/wireshark.md",
-    "CyberSecurity/Nmap-Cheat-Sheet.pdf",
-    "Youtube/DDOS. the lamest way to hack someone.md",
-    "history/cyber history.md",
-    "braindump/media rambling.md",
-    "braindump/my brain.png??.md",
-    "CyberSecurity/ports RAN usefull blergs.md",
     "history",
-    "www.nmap.org.md",
-    "nmap.org.md",
-    "CyberSecurity/NMAP.md",
-    "Youtube/ATTS directory.md",
-    "definitions/definitions.md",
-    "Youtube/DDOS 1 Sources.md",
-    "CyberSecurity/KRYPTOS/SSL n TLS.md",
-    "Youtube/README.md",
-    "Youtube",
-    "Screenshot_20261103_141203.png",
-    "SSL",
-    "CyberSecurity/KRYPTOS",
-    "CyberSecurity/KRYPTOS/Five-ways-to-crack-a-Vigenere-cipher.pdf",
-    "CyberSecurity/network Segragation.canvas",
-    "Pasted image 20261028113715.png",
-    "Pasted image 20261016123442.png",
-    "Pasted image 20261016123151.png",
-    "Pasted image 20261015104243.png"
+    "CyberSecurity/network Segragation.canvas"
   ]
 }

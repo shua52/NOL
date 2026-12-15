@@ -1,3 +1,18 @@
+---
+tags:
+  - offensive
+  - ai
+  - cybersecurity
+  - dir
+  - scripting
+  - web
+  - microsoft
+  - encryption
+  - ran
+  - build
+  - defense
+---
+
 # Description
 RAN for,  my sec 100 test.
 ## log 
@@ -18,7 +33,11 @@ RAN for,  my sec 100 test.
 2026-11-09 - cont + nmap Basics Rehash - Web Attacks start
 2026-11-10 - SQL intro and OWASP
 2026-11-12 - attacking endpoints
-2026-11-16 - cont.
+2026-11-30 - microsoft & linux basic privelage escalation
+2026-12-09 - defense Intro 
+2026-12-14 - finished 3 modules 1 defense evasion 2 enpoints 3 intro to defense. 
+2026-12-15 - cloud pen testing. [[Penatration Testing Fundamentals|red team]] stuff with AWS AIM
+
 
 
 ## DIR
@@ -61,6 +80,8 @@ powershell specific idea, lets start with commands
 cmdlets output somethings akin towards Objects as wed find in [[python]] or another object oriented language  
 
 they are known as [.NET or COM](https://learn.microsoft.com/en-us/powershell/scripting/samples/creating-.net-and-com-objects--new-object-?view=powershell-7.4) 
+
+see [[C family]] and **C#**
 
 ```powershell
 get-help cmd
@@ -395,9 +416,9 @@ aka break in within the scope...
 - doesnt always show false posotives
 - show but dont use
 
-## [[Penatration Testing]].
+## [[Penatration Testing Fundamentals]].
 - do the bad things 
-- see if company is exploitable by doing
+- see if companysor is exploitable by doing
 - the people arent off the table
 
 ## [[Web Structures & Attacks]]
@@ -405,9 +426,36 @@ aka break in within the scope...
 - what are they 
 - who 
 - how
-- atack surface 
-- atack vector 
+- attack surface 
+- attack vector 
 - agentic integration
 - buzzwords buzzwords buzzwords
 
-[[wireshark_basics_reference_guideAI]]
+[[wireshark_basics_reference_guide AI]] 
+
+## Privlage escalation
+
+is a large task in a penatration test and is the holy grail of things to do.
+
+
+doing stuff you dont have permission to do. 
+
+we did this in [[Penatration Testing Fundamentals#LOTL & microsoft privlage escalation]]
+with a simple subset of SQL injection into a terminal and found that the sa user had a blank password. so basically an edge case where we made ourselves run commands as a user we normally would not have access to run commands as... again this was dummy simple worth a shot in the wild.
+
+![[Screenshot_20261130_190441.png]]
+
+its always the cute things u gotta be scared of this is linpeas a automated privlage escalation tester.
+
+
+# Defensive Basics
+
+every Pentester should be able to pass a SOC one at least. to think like an attacker you must be at least in a basic understandment of the defensive fundimentals. to break you must think like a builder. swinging a hammer will only get you so far 
+
+## SOC management
+
+
+
+
+
+

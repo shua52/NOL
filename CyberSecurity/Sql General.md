@@ -1,3 +1,12 @@
+---
+aliases:
+  - MySQL
+  - SQL
+tags:
+  - cybersecurity
+  - build
+  - offensive
+---
 2026-11-10 -> intro to syntax
 here we will discuss alot about databases and SQL. a bit of injection techniques...
 
