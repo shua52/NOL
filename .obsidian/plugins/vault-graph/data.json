@@ -17,7 +17,7 @@
     "\u0000vault-graph:pins:2"
   ],
   "panEnabled": true,
-  "compactAxis": true,
+  "compactAxis": false,
   "unlinkedByFolder": true,
   "unlinkedTintByFolder": false,
   "countBars": true,
@@ -29,5 +29,5 @@
   "lastSeenVersion": "2.9.0",
   "lastSeen": 1797329289454,
   "bandOpen": true,
-  "sheetOpen": false
+  "sheetOpen": true
 }

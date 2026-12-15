@@ -20,6 +20,16 @@
             }
           },
           {
+            "id": "e6f4e2dd6b13386b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
             "id": "ac7b395ff28dec50",
             "type": "leaf",
             "state": {
@@ -51,18 +61,32 @@
             "id": "87ccdfbb226026b0",
             "type": "leaf",
             "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/graph.json",
+                "bFile": ".obsidian/graph.json",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: graph.json  (Working Tree)"
+            }
+          },
+          {
+            "id": "2009ac4768731354",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "CyberSecurity/offsec/SEC-100 RAN.md",
+                "file": "CyberSecurity/coding/C family.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SEC-100 RAN"
+              "title": "C family"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -237,7 +261,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 259.414794921875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -256,10 +280,13 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "dba94bb4b7e3ac9d",
+  "active": "2009ac4768731354",
   "lastOpenFiles": [
     "CyberSecurity/offsec/SEC-100 RAN.md",
     "CyberSecurity/Penatration Testing Fundamentals.md",
+    "Big3common.png",
+    "Screenshot_20261215_121834.png",
+    "Screenshot_20261215_121649.png",
     "Cloud Penatration.md",
     "CyberSecurity/metasploit.md",
     "Web Dev&Ops/PURE FOCUS TASKS.md",
@@ -292,13 +319,9 @@
     "CyberSecurity/Sql General.md",
     "CyberSecurity/AI.md",
     "CyberSecurity/bash.md",
-    "CyberSecurity/Cloud Computing Big 3.md",
     "photos/Screenshot_20261130_123546.png",
     "photos/Screenshot_20261130_113257.png",
-    "CyberSecurity/C???.jpg",
     "Web Dev&Ops",
-    "photos/Pasted image 20261015104243.png",
-    "photos/Pasted image 20261016123151.png",
     "CyberSecurity/coding",
     "home/asciitaurus/Documents",
     "home/asciitaurus",

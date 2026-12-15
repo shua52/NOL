@@ -1,4 +1,18 @@
-#scripting #C #microsoft #ran 
+---
+aliases:
+  - c++
+  - cpp
+  - c#
+  - c notes
+tags:
+  - C
+  - microsoft
+  - scripting
+  - programing
+  - practice
+  - ran
+---
+
 # Log, Descrition, Index 
 
 ## Descrition

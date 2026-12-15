@@ -36,7 +36,7 @@ RAN for,  my sec 100 test.
 2026-11-30 - microsoft & linux basic privelage escalation
 2026-12-09 - defense Intro 
 2026-12-14 - finished 3 modules 1 defense evasion 2 enpoints 3 intro to defense. 
-2026-12-15 - cloud pen testing.
+2026-12-15 - cloud pen testing. [[Penatration Testing Fundamentals|red team]] stuff with AWS AIM
 
 
 

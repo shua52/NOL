@@ -5,6 +5,10 @@ tags:
   - ran
   - web
   - dir
+  - enterprise
+aliases:
+  - pen testing
+  - red team
 ---
 
 penatration testing is any activities that involve being hired to get somwhere your not suposed to be digitally of IRL.
@@ -251,11 +255,43 @@ an IDS just see's you via behavior either anomaly detection or signiture based f
 
 # [[Cloud Penatration]]
 
+computing is going virtual and remote. this trend brings a host of complexity to pen testing.
+
+since you dont own the physical device being tampered it makes thing interesting
+
+cloud pentest follow the same six step process however
+
+## internal enumeration
+
+however lateral movement doesnt matter since its a segmented rented peice of a giant computer farm. therefore you want to re-enumerate the server from within to see private breadcrums in the network to see what you couldnt from the outside. 
+
+## layout and missconfiguration 
+
+CIS gives guidelines on how to properly configure your cloud architucture with your CPS 
+
+![[Screenshot_20261215_121649.png]]
+
+
+## 1) External enumeration
+
+first thing well check our target domain against common CPS hosters via 
+
+### GOOGLE HACKING
+
+![[Screenshot_20261215_121834.png]]
+
+these are basics however the [[Cloud Computing Big 3]] use these subdomains so besure to cross ref if your target is one of them
+
+![[Big3common.png]]
 
 
 # Tools links ETC...
 
 ## tool
+
+[gray hat warefare](https://grayhatwarfare.com/) 
+- a search engine for all things cloud 
+- 
 
 john the ripper
 - a password cracker that uses a passord.txt file 
@@ -311,8 +347,65 @@ https://dorksearch.com/
 [nmap](https://nmap.org/book/) 
 - do i need to say more...
 
+[21 Aws privlage escalation methods](https://rhinosecuritylabs.com/aws/aws-privilege-escalation-methods-mitigation/)
+- rino labs outlines em 
+- IAM methods and mitigation
+
+## glossary 
 
 
+### cloud reff
 
+Amazon Web Services (AWS):
 
+    amazonaws.com
+    cloudfront.net
+    elasticbeanstalk.com
+    s3.amazonaws.com
 
+Microsoft Azure:
+
+    blob.core.windows.net
+    file.core.windows.net
+    queue.core.windows.net
+    table.core.windows.net
+    scm.azurewebsites.net
+    p.azurewebsites.net
+    azurewebsites.net
+    vault.azure.net
+    azurewebsites.net
+    database.windows.net
+    documents.azure.com
+    cloudapp.net
+    onmicrosoft.com
+    azure-api.net
+    azureedge.net
+
+Google Cloud Platform (GCP):
+
+    storage.googleapis.com
+    firebaseio.com
+    appspot.com
+    cloudfunctions.net
+    firebaseapp.com
+
+IBM Cloud:
+
+    cloud.ibm.com
+    mybluemix.net
+
+Oracle Cloud:
+
+    oraclecloud.com
+
+Alibaba Cloud:
+
+    aliyuncs.com
+
+DigitalOcean:
+
+    digitaloceanspaces.com
+
+Heroku:
+
+    herokuapp.com

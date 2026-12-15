@@ -392,3 +392,21 @@ intrusion Detection System
 # SOC
 
 Security Operation Control
+
+---
+
+# CIS
+
+Center for Internet Security
+
+---
+
+# CPS
+
+cloud service providers
+
+---
+
+# AWS
+
+Amazon Web Sercvice
