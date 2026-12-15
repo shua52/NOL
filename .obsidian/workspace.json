@@ -25,6 +25,20 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Cloud Penatration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cloud Penatration"
+            }
+          },
+          {
+            "id": "dba94bb4b7e3ac9d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "CyberSecurity/Penatration Testing Fundamentals.md",
                 "mode": "source",
                 "source": false
@@ -48,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -242,13 +256,15 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "ac7b395ff28dec50",
+  "active": "dba94bb4b7e3ac9d",
   "lastOpenFiles": [
     "CyberSecurity/offsec/SEC-100 RAN.md",
+    "CyberSecurity/Penatration Testing Fundamentals.md",
+    "Cloud Penatration.md",
+    "CyberSecurity/metasploit.md",
     "Web Dev&Ops/PURE FOCUS TASKS.md",
     "CyberSecurity/coding/C family.md",
     "HOME.md",
-    "CyberSecurity/Penatration Testing Fundamentals.md",
     "CyberSecurity/Intermediate Tools.md",
     "Web Dev&Ops/Untitled.md",
     "Untitled.base",
@@ -267,7 +283,6 @@
     "Youtube/ATTS directory.md",
     "Youtube/DDOS. the lamest way to hack someone.md",
     "photos/escalationsql.png",
-    "CyberSecurity/metasploit.md",
     "CyberSecurity/wireshark_basics_reference_guideAI.md",
     "MySQL.md",
     "braindump/braIndex.md",
@@ -278,7 +293,6 @@
     "CyberSecurity/AI.md",
     "CyberSecurity/bash.md",
     "CyberSecurity/Cloud Computing Big 3.md",
-    "CyberSecurity/NMAP.md",
     "photos/Screenshot_20261130_123546.png",
     "photos/Screenshot_20261130_113257.png",
     "CyberSecurity/C???.jpg",

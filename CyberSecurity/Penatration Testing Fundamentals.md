@@ -249,15 +249,20 @@ something else of note is a technology called [IDS](https://www.paloaltonetworks
 
 an IDS just see's you via behavior either anomaly detection or signiture based for known attack patterns. 
 
-
-# Password cracking
-
+# [[Cloud Penatration]]
 
 
 
 # Tools links ETC...
 
 ## tool
+
+john the ripper
+- a password cracker that uses a passord.txt file 
+- must be comprised via the unshadow tool via 
+	- passwd file
+	- and etc/shadow/ 
+	- for the given users 
 [[metasploit]]
 - most common youtuber trap for exploit sharing 
 - ai recomended by slop channels
