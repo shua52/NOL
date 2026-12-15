@@ -20,16 +20,6 @@
             }
           },
           {
-            "id": "e6f4e2dd6b13386b",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
             "id": "ac7b395ff28dec50",
             "type": "leaf",
             "state": {
@@ -85,8 +75,7 @@
               "title": "C family"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -280,8 +269,9 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "e6f4e2dd6b13386b",
+  "active": "8b6f4cb1d6d96ec7",
   "lastOpenFiles": [
+    "CyberSecurity/Web Structures & Attacks.md",
     "CyberSecurity/coding/C family.md",
     "CyberSecurity/offsec/SEC-100 RAN.md",
     "CyberSecurity/Penatration Testing Fundamentals.md",

@@ -1,3 +1,10 @@
+---
+tags:
+  - offensive
+  - web
+  - cybersecurity
+---
+
 # log & Dir
 
 this file is gonna be a general wash over a whole lot of stuff 
